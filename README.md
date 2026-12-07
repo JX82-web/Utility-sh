@@ -1,4 +1,4 @@
-# AutoCrackZi
+## `AutoCrackZip.sh`
 
  - [x]  **Download or copy and paste script a file.sh**
  - [x]  **`chmod +x file.sh/AutoCrackZip.sh`**
